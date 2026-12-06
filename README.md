@@ -1,64 +1,39 @@
-\# Student Management System
+# Student Management System
 
-
-
-\## Description
+## Description
 
 This project is used to manage student details.
 
+## Features
 
+- Add student details
+- View student details
+- Update student details
+- Delete student details
 
-\## Features
+## Technologies Used
 
-\- Add student details
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
 
-\- View student details
+## Installation
 
-\- Update student details
+1. Download or clone the project.
+2. Install XAMPP.
+3. Start Apache and MySQL.
+4. Open the project in the browser.
 
-\- Delete student details
-
-
-
-\## Technologies Used
-
-\- HTML
-
-\- CSS
-
-\- JavaScript
-
-\- PHP
-
-\- MySQL
-
-
-
-\## Installation
-
-1\. Download or clone the project.
-
-2\. Install XAMPP.
-
-3\. Start Apache and MySQL.
-
-4\. Open the project in the browser.
-
-
-
-\## Usage
+## Usage
 
 Open the application and manage student records.
 
-
-
-\## Screenshots
+## Screenshots
 
 Add project screenshots here.
 
-
-
-\## License
+## License
 
 This project is for educational purposes.
-
